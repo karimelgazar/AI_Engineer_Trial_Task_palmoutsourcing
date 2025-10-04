@@ -15,16 +15,8 @@ Karim Elgazar
 
 To run the projects, first clone the repository:
 ```bash
-git clone <repository_url>
-cd <repository_name>
-```
-
-Then, set up the Conda environment (assuming you have one named `rag_saas`):
-
-Bash
-
-```
-conda activate rag_saas
+git clone https://github.com/karimelgazar/AI_Engineer_Trial_Task_palmoutsourcing
+cd AI_Engineer_Trial_Task_palmoutsourcing
 ```
 
 You will need a Gemini API Key. Create a `.env` file in each task's directory (`task_1_eval_harness` and `task_2_rag_api`) and add your key:
