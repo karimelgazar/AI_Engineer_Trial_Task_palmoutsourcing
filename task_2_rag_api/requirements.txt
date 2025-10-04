@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+google-generativeai
+python-dotenv
+requests
+langchain
+langchain-google-genai
+faiss-cpu

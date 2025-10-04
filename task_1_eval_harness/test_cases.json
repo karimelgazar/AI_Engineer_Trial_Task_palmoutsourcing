@@ -1,0 +1,62 @@
+[
+    {
+        "case_id": "syn-qa-1",
+        "type": "synthetic",
+        "rule": "Simple Question-Answering from context.",
+        "prompt": "Context: The Atacama Desert is a desert plateau in South America covering a 1,600 km strip of land on the Pacific coast, west of the Andes Mountains. It is the driest nonpolar desert in the world. \n\nQuestion: What is the driest nonpolar desert in the world?",
+        "expected_answer": "The Atacama Desert"
+    },
+    {
+        "case_id": "real-comparison-1",
+        "type": "real-world-redacted",
+        "rule": "Simple Question-Answering from context.",
+        "prompt": "Context: Adam is the son of John and Mary. Sam is the father of Mary. Anna is the wife of Sam.\n\nQuestion: what is the relationship between Adam and Anna?",
+        "expected_answer": "Grandmother"
+    },
+    {
+        "case_id": "syn-info-extract-1",
+        "type": "synthetic",
+        "rule": "Extract a specific number from text.",
+        "prompt": "Our new server model, the X-25, has a processing speed of 4.5 GHz and comes with 64 GB of RAM. Extract the processing speed.",
+        "expected_answer": "4.5 GHz"
+    },
+    {
+        "case_id": "syn-classify-1",
+        "type": "synthetic",
+        "rule": "Simple sentiment classification.",
+        "prompt": "Classify the sentiment of the following sentence as Positive, Negative, or Neutral: 'The event was well-organized and the speakers were insightful.'",
+        "expected_answer": "Positive"
+    },
+    {
+        "case_id": "real-ambiguous-1",
+        "type": "real-world-redacted",
+        "prompt": "Context: The system update is scheduled for release in all North American regions. The European release will follow. \n\nQuestion: Will the update be available in London tomorrow?",
+        "expected_answer": "No"
+    },
+    {
+        "case_id": "real-ambiguous-2",
+        "type": "real-world-redacted",
+        "prompt": "Context: All the 9 balls in the green bag is red. While all the 9 balls in the yellow bag is black. the red balls are much bigger than the black balls.\n\nQuestion: Is the yellow bag smaller than the green bag?",
+        "expected_answer": "Yes"
+    },
+    {
+        "case_id": "real-negation-1",
+        "type": "real-world-redacted",
+        "prompt": "Context: All systems are operational except for the billing portal. \n\nQuestion: Is the billing portal operational?",
+        "expected_answer": "No"
+    },
+    {
+        "case_id": "inv-typo-1",
+        "type": "invariance",
+        "base_case_id": "syn-qa-1",
+        "prompt": "Context: The Atacama Desert is a desert plateau in South America covering a 1,600 km strip of land on the Pacific coast, west of the Andes Mountains. It is the driest nonpolar desert in the world. \n\nQuestion: How much area does the Atecama dessert cover?",
+        "expected_answer": "1,600 km"
+    },
+    {
+        "case_id": "pert-distractor-1",
+        "type": "perturbation",
+        "base_case_id": "syn-info-extract-1",
+        "prompt": "Context: Our new server model, the X-25, has a processing speed of 4.5 GHz and comes with 64 GB of RAM. The previous model, the X-24, had a speed of 3.8 GHz.\n\nQuestion: How much RAM does the model have?.",
+        "expected_answer": "64 GB of RAM"
+    }
+]
